@@ -1,0 +1,79 @@
+@import './tokens.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/*
+ * Global styles and a11y helpers.  
+ * Incorporate patterns defined in the D‑9 A11y/Perf checklist: skip links,
+ * focus rings, reduced motion overrides and accessible table helpers.  
+ */
+
+/* Skip link styles: hidden off‑screen until focused */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: auto;
+  background: var(--brand-on-dark);
+  color: var(--bg);
+  padding: 0.5rem 1rem;
+  border-radius: 0.25rem;
+  font-size: 0.875rem;
+  text-decoration: none;
+  z-index: 1000;
+}
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+}
+
+/* Default focus ring for interactive elements that meet contrast requirements */
+:where(a, button, input, select, textarea, [role="button"], [tabindex]:not([tabindex="-1"])):focus-visible {
+  outline: 2px solid var(--brand-on-dark);
+  outline-offset: 2px;
+}
+
+/* Reduced motion support: disable animations/transitions when preferred */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Table accessibility helpers */
+table {
+  border-collapse: collapse;
+  width: 100%;
+}
+th[aria-sort] {
+  position: relative;
+  cursor: pointer;
+}
+th[aria-sort="ascending"]::after {
+  content: "▲";
+  margin-left: 0.25rem;
+}
+th[aria-sort="descending"]::after {
+  content: "▼";
+  margin-left: 0.25rem;
+}
+
+/* Chips (tags) for filters; positive/negative chip colours come from tokens */
+.chip--pos {
+  background: var(--positive);
+  color: var(--bg);
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+}
+.chip--neg {
+  background: var(--negative-on-dark);
+  color: var(--bg);
+  padding: 0.25rem 0.5rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+}

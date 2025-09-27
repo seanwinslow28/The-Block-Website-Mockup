@@ -1,0 +1,58 @@
+/*
+ * Design tokens for the Block news app.  
+ * These variables live at the root level so that Tailwind can reference
+ * them via var(--variable) in tailwind.config.ts.  
+ * The dark palette is the default for this application.
+ */
+:root {
+  /* Use dark as the default color scheme */
+  color-scheme: dark;
+
+  --bg: #0B0F19;
+  --surface: #111827;
+  --overlay: #0F1626;
+  --text: #FFFFFF;
+  --muted: #9CA3AF;
+  --brand: #2140FF;
+  --brand-strong: #1027E5;
+  --brand-on-dark: #5B84FF;
+  --line: #1F2937;
+  --line-strong: #6B7280;
+  --positive: #16C784;
+  --negative: #EA3943;
+  --negative-on-dark: #FF4D5A;
+  --accent-ink: #081618;
+  --accent-1: #002C33;
+  --accent-2: #02606F;
+  --accent-3: #01A7C1;
+  --tile-rest: #D7F6FA;
+  --lime: #E4FE66;
+}
+
+/*
+ * Light mode override.  
+ * When the html element has class `light`, these values override the
+ * defaults above.  The Block site currently does not offer a light theme
+ * but this structure makes it easy to add one later.
+ */
+.light {
+  --bg: #ffffff;
+  --surface: #f9fafb;
+  --overlay: #f3f4f6;
+  --text: #111827;
+  --muted: #6b7280;
+  --brand: #2140ff;
+  --brand-strong: #1027e5;
+  --brand-on-dark: #2140ff;
+  --line: #e5e7eb;
+  --line-strong: #d1d5db;
+  --positive: #16c784;
+  --negative: #ea3943;
+  --negative-on-dark: #ea3943;
+  --accent-ink: #f9fafb;
+  --accent-1: #e0f2f7;
+  --accent-2: #bae6fd;
+  --accent-3: #67e8f9;
+  --tile-rest: #e0fdfb;
+  --lime: #e4fe66;
+}

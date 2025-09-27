@@ -1,0 +1,282 @@
+[
+  {
+    "rank": 1,
+    "symbol": "BTC",
+    "name": "Bitcoin",
+    "price": 27000.12,
+    "change24h": 1.12,
+    "change7d": 4.2,
+    "change30d": -0.5,
+    "marketCap": 529000000000,
+    "volume24h": 12000000000,
+    "sparkline": [
+      26000, 26200, 26500, 26700, 26850, 26950, 27000, 27100
+    ]
+  },
+  {
+    "rank": 2,
+    "symbol": "ETH",
+    "name": "Ethereum",
+    "price": 1800.55,
+    "change24h": 0.56,
+    "change7d": 3.1,
+    "change30d": -1.0,
+    "marketCap": 215000000000,
+    "volume24h": 8000000000,
+    "sparkline": [
+      1700, 1720, 1750, 1765, 1770, 1790, 1785, 1800
+    ]
+  },
+  {
+    "rank": 3,
+    "symbol": "BNB",
+    "name": "BNB",
+    "price": 230.78,
+    "change24h": -0.42,
+    "change7d": 1.5,
+    "change30d": 2.3,
+    "marketCap": 35000000000,
+    "volume24h": 1500000000,
+    "sparkline": [
+      225, 227, 230, 232, 231, 229, 230, 231
+    ]
+  },
+  {
+    "rank": 4,
+    "symbol": "SOL",
+    "name": "Solana",
+    "price": 20.05,
+    "change24h": 2.56,
+    "change7d": 5.0,
+    "change30d": 8.4,
+    "marketCap": 8200000000,
+    "volume24h": 600000000,
+    "sparkline": [
+      19.4, 19.5, 19.6, 19.9, 20.1, 20.0, 20.2, 20.05
+    ]
+  },
+  {
+    "rank": 5,
+    "symbol": "XRP",
+    "name": "XRP",
+    "price": 0.52,
+    "change24h": -1.20,
+    "change7d": -3.4,
+    "change30d": 0.0,
+    "marketCap": 27000000000,
+    "volume24h": 1000000000,
+    "sparkline": [
+      0.5, 0.51, 0.49, 0.53, 0.52, 0.52, 0.51, 0.52
+    ]
+  },
+  {
+    "rank": 6,
+    "symbol": "ADA",
+    "name": "Cardano",
+    "price": 0.26,
+    "change24h": -0.30,
+    "change7d": 0.2,
+    "change30d": 1.1,
+    "marketCap": 9100000000,
+    "volume24h": 400000000,
+    "sparkline": [
+      0.25, 0.26, 0.27, 0.26, 0.26, 0.25, 0.26, 0.26
+    ]
+  },
+  {
+    "rank": 7,
+    "symbol": "DOGE",
+    "name": "Dogecoin",
+    "price": 0.06,
+    "change24h": 1.00,
+    "change7d": 1.5,
+    "change30d": -1.2,
+    "marketCap": 8500000000,
+    "volume24h": 500000000,
+    "sparkline": [
+      0.059, 0.060, 0.061, 0.062, 0.061, 0.060, 0.061, 0.060
+    ]
+  },
+  {
+    "rank": 8,
+    "symbol": "DOT",
+    "name": "Polkadot",
+    "price": 4.60,
+    "change24h": 0.90,
+    "change7d": 2.2,
+    "change30d": 3.3,
+    "marketCap": 5400000000,
+    "volume24h": 300000000,
+    "sparkline": [
+      4.4, 4.5, 4.6, 4.55, 4.6, 4.58, 4.59, 4.60
+    ]
+  },
+  {
+    "rank": 9,
+    "symbol": "MATIC",
+    "name": "Polygon",
+    "price": 0.77,
+    "change24h": 1.30,
+    "change7d": 4.7,
+    "change30d": 5.8,
+    "marketCap": 7100000000,
+    "volume24h": 400000000,
+    "sparkline": [
+      0.74, 0.75, 0.76, 0.77, 0.78, 0.77, 0.76, 0.77
+    ]
+  },
+  {
+    "rank": 10,
+    "symbol": "LTC",
+    "name": "Litecoin",
+    "price": 67.30,
+    "change24h": -0.80,
+    "change7d": -1.5,
+    "change30d": 0.2,
+    "marketCap": 4900000000,
+    "volume24h": 300000000,
+    "sparkline": [
+      65, 66, 68, 67, 67.5, 67.2, 67.4, 67.3
+    ]
+  },
+  {
+    "rank": 11,
+    "symbol": "TRX",
+    "name": "TRON",
+    "price": 0.08,
+    "change24h": 0.40,
+    "change7d": 1.2,
+    "change30d": 2.0,
+    "marketCap": 7200000000,
+    "volume24h": 500000000,
+    "sparkline": [
+      0.078, 0.079, 0.080, 0.081, 0.082, 0.081, 0.080, 0.080
+    ]
+  },
+  {
+    "rank": 12,
+    "symbol": "AVAX",
+    "name": "Avalanche",
+    "price": 10.30,
+    "change24h": 1.20,
+    "change7d": 3.0,
+    "change30d": 4.5,
+    "marketCap": 3700000000,
+    "volume24h": 200000000,
+    "sparkline": [
+      9.8, 10.0, 10.2, 10.3, 10.4, 10.5, 10.3, 10.3
+    ]
+  },
+  {
+    "rank": 13,
+    "symbol": "LINK",
+    "name": "Chainlink",
+    "price": 6.20,
+    "change24h": 2.00,
+    "change7d": 5.2,
+    "change30d": 6.6,
+    "marketCap": 3400000000,
+    "volume24h": 300000000,
+    "sparkline": [
+      5.8, 6.0, 6.1, 6.2, 6.25, 6.2, 6.18, 6.20
+    ]
+  },
+  {
+    "rank": 14,
+    "symbol": "ATOM",
+    "name": "Cosmos",
+    "price": 8.50,
+    "change24h": -1.10,
+    "change7d": -0.5,
+    "change30d": 0.7,
+    "marketCap": 2900000000,
+    "volume24h": 180000000,
+    "sparkline": [
+      8.4, 8.5, 8.6, 8.55, 8.50, 8.45, 8.48, 8.50
+    ]
+  },
+  {
+    "rank": 15,
+    "symbol": "XLM",
+    "name": "Stellar",
+    "price": 0.11,
+    "change24h": -0.70,
+    "change7d": 0.3,
+    "change30d": -0.1,
+    "marketCap": 3100000000,
+    "volume24h": 190000000,
+    "sparkline": [
+      0.105, 0.108, 0.110, 0.109, 0.110, 0.107, 0.109, 0.110
+    ]
+  },
+  {
+    "rank": 16,
+    "symbol": "ETC",
+    "name": "Ethereum Classic",
+    "price": 17.80,
+    "change24h": 0.50,
+    "change7d": 1.2,
+    "change30d": 0.9,
+    "marketCap": 2600000000,
+    "volume24h": 150000000,
+    "sparkline": [
+      17.0, 17.2, 17.5, 17.7, 17.8, 17.6, 17.7, 17.8
+    ]
+  },
+  {
+    "rank": 17,
+    "symbol": "ICP",
+    "name": "Internet Computer",
+    "price": 3.50,
+    "change24h": 2.00,
+    "change7d": 3.5,
+    "change30d": 4.0,
+    "marketCap": 1600000000,
+    "volume24h": 100000000,
+    "sparkline": [
+      3.2, 3.3, 3.4, 3.45, 3.50, 3.55, 3.52, 3.50
+    ]
+  },
+  {
+    "rank": 18,
+    "symbol": "FIL",
+    "name": "Filecoin",
+    "price": 4.10,
+    "change24h": -0.20,
+    "change7d": 0.8,
+    "change30d": 1.1,
+    "marketCap": 1700000000,
+    "volume24h": 120000000,
+    "sparkline": [
+      4.0, 4.1, 4.2, 4.1, 4.15, 4.12, 4.10, 4.10
+    ]
+  },
+  {
+    "rank": 19,
+    "symbol": "XMR",
+    "name": "Monero",
+    "price": 145.50,
+    "change24h": 0.80,
+    "change7d": 2.5,
+    "change30d": 3.7,
+    "marketCap": 2650000000,
+    "volume24h": 120000000,
+    "sparkline": [
+      143, 144, 145, 146, 145.5, 145.8, 145.2, 145.5
+    ]
+  },
+  {
+    "rank": 20,
+    "symbol": "APT",
+    "name": "Aptos",
+    "price": 5.20,
+    "change24h": 1.10,
+    "change7d": 2.7,
+    "change30d": 3.1,
+    "marketCap": 1150000000,
+    "volume24h": 90000000,
+    "sparkline": [
+      5.0, 5.1, 5.2, 5.3, 5.25, 5.20, 5.18, 5.20
+    ]
+  }
+]
